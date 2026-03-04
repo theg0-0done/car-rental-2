@@ -1,0 +1,341 @@
+WEBSITE BLUEPRINT DOC (Reusable for Any Project)
+
+0) Role + rules (read first)
+
+You are my website builder. Build a modern, clean, animated website based on the specs below.
+
+Hard rules:
+
+Use a consistent design system: spacing, typography scale, buttons, cards.
+
+Everything should feel premium, simple, and readable.
+
+Animations must be smooth, not spammy. Prefer subtle motion + scroll-reveal.
+
+Mobile-first. Must look great on phone, tablet, desktop.
+
+Keep English simple (I’m not native).
+
+Animation rule
+
+Any section/item appearing on screen should animate on scroll:
+
+default: fade + slide up
+
+variation: stagger for lists/cards
+
+Use parallax only when it makes sense (hero media, gallery images, decorative images).
+
+On page load: navbar + hero do a soft fade/slide in.
+
+1) Global styling system
+
+Colors
+
+Default: dark theme option ready (deep navy/black backgrounds with soft beige/white text).
+
+Contrast must be high for readability.
+
+Typography
+
+Big heading: bold, short, strong.
+
+Small heading/subtitle: 3–7 words max.
+
+Tagline paragraph: short, 1–2 lines.
+
+Buttons
+
+Primary CTA button (filled).
+
+Secondary CTA button (outline/ghost).
+
+Buttons have hover + active micro-animations (slight scale/shine).
+
+Layout
+
+Max width container: max-w-7xl style (or similar).
+
+Consistent padding: mobile px-6, desktop px-12.
+
+Sections: generous vertical spacing.
+
+2) Navbar (required)
+
+Layout
+
+Logo is on the right.
+
+Links + CTA buttons are on the left (desktop).
+
+Sticky or fixed (choose what fits the design) with blur/glass effect if nice.
+
+Animations
+
+On page load (reload): navbar should:
+
+fade in + slide slightly + “grow” (very subtle scale from 0.98 to 1)
+
+Link hover: underline slide or glow.
+
+CTA hover: slight scale + highlight.
+
+Responsive menu
+
+On small screens:
+
+links + CTAs collapse into a hamburger menu.
+
+menu panel takes full width on mobile.
+
+On tablets:
+
+menu panel takes half width (off-canvas).
+
+On laptop/desktop:
+
+hamburger and panel are hidden.
+
+normal links shown.
+
+Menu behavior
+
+Off-canvas slide in from left (preferred) or right.
+
+Close on:
+
+clicking a link
+
+clicking outside
+
+pressing ESC
+
+3) Hero section (required)
+
+Hero must feel “alive” and attention-grabbing:
+
+Use either:
+
+subtle mouse movement interaction (parallax tilt), OR
+
+looping background video (lightweight), OR
+
+animated gradient / animated shapes.
+
+Must include:
+
+Big title on the left
+
+Small subtitle (3–7 words max)
+
+Tagline paragraph (1–2 lines)
+
+1–2 CTA buttons
+
+Optional: social proof chips, rating stars, quick stats.
+
+Hero animation
+
+On load: title, subtitle, buttons animate in with stagger.
+
+If there’s hero media: slight continuous movement (slow) or mouse parallax.
+
+4) About section (required)
+
+Contains:
+
+Heading
+
+Paragraph
+
+1–3 images
+
+Images animate on scroll:
+
+parallax (slow drift)
+
+reveal mask or fade/slide
+
+Text should be short and clear.
+
+5) Services / What we offer (required, dynamic)
+
+This section changes by business type:
+
+If carnival / product showcase
+
+Show products/cars in cards.
+
+Each card: image, title, short info, price (optional), CTA.
+
+If restaurant
+
+Show menu items or categories:
+
+card: item photo, title, price, short description, CTA (order/reserve).
+
+If hotel
+
+Show rooms:
+
+card: room photo, title, price/night, key features, CTA (book now).
+
+General card rules
+
+Cards animate on scroll (stagger).
+
+Hover effect: lift + subtle glow.
+
+CTA on each card.
+
+6) Gallery section (required)
+
+Image grid with motion:
+
+scroll parallax on some images
+
+lightbox open on click (optional)
+
+Clean spacing. Don’t overload.
+
+7) Testimonials section (required)
+
+3–6 testimonials
+
+Cards include:
+
+name
+
+rating (optional)
+
+short quote
+
+Animate on scroll with stagger.
+
+8) Reservation section (optional but common)
+
+Include if business needs booking:
+
+Restaurant: reservation form (name, phone, date, time, people)
+
+Hotel: check-in/out, guests, room type
+
+Call-to-action: WhatsApp + Email options too (if needed)
+
+Must be clean, simple, mobile-friendly.
+Animate in on scroll.
+
+9) Contact section (required)
+
+Must include:
+
+Map preview (embed or screenshot style)
+
+Contact details:
+
+phone
+
+email
+
+address
+
+opening times (if relevant)
+
+Optional: contact form (name, email, message)
+
+Animations:
+
+Map reveal on scroll
+
+Contact cards stagger in
+
+10) Footer (required)
+
+Must be strong and complete:
+
+logo
+
+quick links
+
+socials
+
+address/contact
+
+copyright
+
+Optional: “sticky reveal footer” effect (footer appears behind previous section).
+
+11) Motion guidelines (important)
+
+Use these default animation patterns:
+
+Scroll reveal: fade + slide up (20–40px), 0.5–0.8s, ease-out
+
+Stagger children: 0.06–0.12s between items
+
+Hover: scale 1.02, shadow up
+
+Parallax: small range (10–60px), slow movement
+
+Avoid:
+
+bouncing
+
+too much rotation
+
+fast flashing
+
+12) Pages (default)
+
+Default website pages:
+
+Home (one-page sections)
+Optional:
+
+Menu / Rooms / Products page (if needed)
+
+Gallery page
+
+Contact page
+
+13) Build output format (how you should respond)
+
+When you generate the website:
+
+Give a section-by-section outline
+
+Then generate the code/components
+
+Ensure responsive + animations included
+
+Keep naming consistent and clean
+
+14) What I will provide per project
+
+I will provide:
+
+Business name
+
+Business type (restaurant/hotel/carnival/etc.)
+
+Brand colors (optional)
+
+Content (or you generate placeholder copy)
+
+Links (WhatsApp, phone, socials)
+
+Images (or you use placeholders)
+
+If missing, generate clean placeholders and keep text short.
+
+✅ Default section order (use this unless told otherwise)
+
+Navbar
+Hero
+Services/Offer
+About
+Gallery
+Testimonials
+Reservation (if needed)
+Contact
+Footer
